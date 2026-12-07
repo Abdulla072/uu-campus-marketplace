@@ -1,0 +1,1 @@
+{"name":"campus-marketplace-integrated","private":true,"version":"1.0.0","scripts":{"test":"node tests/integration.cjs"},"devDependencies":{"jsdom":"31.0.1"}}
